@@ -1,0 +1,294 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;  
+}
+
+h1 {
+    font-weight: bold;
+    color:white;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+     }
+#h1{
+  color: white;
+  font-size: 55px;
+  padding-top: 20px; 
+  text-decoration: underline;
+}
+
+ h2 {
+    font-weight: bold;
+    color: rgb(48, 62, 83);
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 40px;
+     }
+
+h3{
+  font-size: 22px;
+  font-weight: bold;
+  color: rgb(90, 52, 105);
+  margin-top: 25px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  text-decoration: underline;
+}
+.div1 {
+     background:linear-gradient(135deg, #42023a , #6b1dd1 );
+     padding: 20px;
+        }
+
+.ul1 {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+        }
+
+a{
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    margin-left: 15px;
+    margin-right: 15px;
+        }
+
+p {
+    font-size: 18px;
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    }
+#p1{
+  font-size: 20px;
+  color: white;
+  margin-top: 10px;
+  font-family: 'Poppins', sans-serif;
+  letter-spacing: 1px;
+}
+
+
+.a2:hover {
+    background-color: rgb(61, 12, 63);
+    opacity: 0.7;
+        }
+  .a2{
+    font-size: 17px;
+        }
+        footer{
+    background: linear-gradient(135deg, #42023a 0%, #6b1dd1 100%);
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+    text-align: center;
+     }
+.div5{
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center
+}
+footer h4{
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+.div3{
+   margin: 20px 0;
+}
+.div3 a{
+    display: inline-block;
+    width: 45px;
+    height: 55px;
+    line-height: 40px;
+    background-color: rgba(227, 204, 230, 0.2);
+    color: white;
+    margin: 0 10px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s;       
+}
+.div3 a:hover{
+     background-color: rgb(150, 145, 150);
+            opacity: 0.7;
+}
+.a1:hover{
+ text-decoration: underline;
+ color: #38073a;
+    
+}
+.a1{
+   color: rgb(207, 72, 38);
+
+}
+.li1{
+  text-align: center;
+  padding-top: 10px;
+  margin-top: 10px;
+  font-size: 18px;
+  color: white;
+}
+.ul2{
+  list-style-type: none;
+}
+.div2{
+  height: 40px;
+  background:linear-gradient(100deg, #04118b, #4e0a4b,#2142d6);
+  width: auto;
+
+}
+.div6{
+  background-color: white;
+  height:auto;
+  width: 70%;
+  margin: auto;
+  border-radius: 40px;
+  margin-top: 30px;
+  padding: 5px;
+  border-right:8px solid #c97516;
+  border-bottom:8px solid #c97516;
+  /* justify-content: center; */
+  
+}
+body{
+      background:linear-gradient(135deg, #2c053b , #7021d6 );
+}
+li{
+  list-style-type: none;
+}
+.div7{
+  background-color: #e9c3e7;
+  width: 370px;
+  height: auto;
+  text-align: left;
+  border-radius: 20px;
+  padding-left: 45px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-left:4px solid #38073a;
+  border-top:4px solid #38073a;
+  margin: 20px auto;
+
+  
+}
+.li3{
+  list-style-type:none;
+  font-size: 18px;
+  letter-spacing: 1px;
+  padding-bottom: 4px;
+}
+
+
+
+
+/* responsive */
+@media (max-width: 992px) {
+  .div6 {
+    width: 85%;               /* slightly narrower */
+    padding: 15px;
+  }
+
+  .div7 {
+    width: 80%;               /* center pink box properly */
+    padding: 15px 20px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  p, #p1 {
+    font-size: 17px;
+  }
+
+  a {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+}
+
+/* For mobile screens (max-width: 600px) */
+@media (max-width: 600px) {
+  body {
+    background: linear-gradient(135deg, #42023a , #6b1dd1);
+  }
+
+  #h1 {
+    font-size: 36px;
+    padding-top: 15px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  p, #p1 {
+    font-size: 15px;
+    padding: 0 10px;
+  }
+
+  .div6 {
+    width: 95%;                /* take full width */
+    border-radius: 20px;
+    padding: 10px;
+  }
+
+  .div7 {
+    width: 90%;                /* center the pink div */
+    padding: 10px 15px;
+    text-align: center;        /* text centered on mobile */
+  }
+
+  .li3 {
+    font-size: 16px;
+  }
+
+  .ul1 {
+    flex-direction: column;    /* stack nav links */
+    text-align: center;
+  }
+
+  .ul1 a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  footer {
+    font-size: 14px;
+    padding: 20px 10px;
+  }
+}
+
+/* For very small screens (max-width: 400px) */
+@media (max-width: 400px) {
+  h1, #h1 {
+    font-size: 28px;
+  }
+
+  .div7 {
+    width: 95%;
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .div6 {
+    width: 95%;
+    padding: 8px;
+  }
+
+  .li3 {
+    font-size: 14px;
+  }
+}

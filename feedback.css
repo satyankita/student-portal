@@ -1,0 +1,366 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+h1 {
+    font-weight: bold;
+    color:white;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+
+h2 {
+    font-weight: bold;
+    color: rgb(48, 62, 83);
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 32px;
+    text-align: center;
+    margin-top: 40px;
+}
+.div1 {
+    background:linear-gradient(135deg, #42023a , #6b1dd1 );
+    padding: 20px;
+}
+
+
+.ul1 {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+a{
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.a2:hover {
+    background-color: rgb(61, 12, 63);
+opacity: 0.7;
+        }
+footer{
+    background: linear-gradient(135deg, #42023a 0%, #6b1dd1 100%);
+    color: white;
+    padding: 40px 20px;
+    margin-top: 50px;
+    text-align: center;
+     }
+.div5{
+    max-width: 1200px;
+    margin: 0 auto;
+    /* text-align: center */
+}
+footer h4{
+    font-size: 1.5em;
+    margin-bottom: 15px;
+}
+.div3{
+   margin: 20px 0;
+}
+.div3 a{
+    display: inline-block;
+    width: 45px;
+    height: 55px;
+    line-height: 40px;
+    background-color: rgba(219, 212, 219, 0.2);
+    color: white;
+    margin: 0 10px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: all 0.3s;       
+}
+.a1:hover{
+    text-decoration: underline;
+    color: #38073a;
+    
+}
+.a1{
+   color: rgb(207, 72, 38);
+
+}
+.li1{
+   text-align: center;
+   padding-top: 10px;
+   margin-top: 10px;
+   font-size: 18px;
+   color: white;
+}
+.ul2{
+   list-style-type: none;
+}
+.div3 a:hover{
+     background-color: rgb(150, 145, 150);
+     opacity: 0.7;
+}
+/* Main Content Styles */
+ main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+main h1 {
+    color: white;
+    font-size: 55px;
+    padding-top: 20px;
+    text-decoration: underline;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+main > p {
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+}
+main > hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(100deg, #04118b, #4e0a4b, #2142d6);
+    margin: 30px 0;
+}
+
+ /* Form Container */
+form {
+    background-color: white;
+    border-radius: 40px;
+    padding: 40px;
+    margin-top: 30px;
+    border-right: 8px solid #c97516;
+    border-bottom: 8px solid #c97516;
+}
+
+form h2 {
+    font-weight: bold;
+    color: rgb(48, 62, 83);
+    margin-bottom: 25px;
+    font-size: 32px;
+    text-align: center;
+}
+
+/* Form Section Divs */
+.form-section {
+    background-color: #f8f4ff;
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 4px solid #38073a;
+    border-top: 4px solid #38073a;
+    transition: all 0.3s;
+}
+
+.form-section:hover {
+    box-shadow: 0 5px 15px rgba(56, 7, 58, 0.2);
+    transform: translateY(-2px);
+}
+
+.section-title {
+    color: rgb(90, 52, 105);
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-decoration: underline;
+}
+
+/* Form Labels and Inputs */
+label {
+    font-size: 18px;
+    color: rgb(48, 62, 83);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+select,
+textarea {
+width: 100%;
+padding: 12px;
+font-size: 16px;
+border: 2px solid #e9c3e7;
+border-radius: 8px;
+margin-bottom: 20px;
+font-family: Arial, sans-serif;
+}
+
+
+input[type="radio"] + label,
+input[type="checkbox"] + label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+/* Radio/Checkbox Containers */
+form label {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: rgb(90, 52, 105);
+    font-size: 19px;
+}
+
+/* Textarea */
+textarea {
+    min-height: 120px;
+}
+
+button[type="submit"] {
+    background: linear-gradient(135deg, #42023a, #6b1dd1);
+    color: white;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 25px;
+    display: block;
+    margin: 30px auto 0;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(107, 29, 209, 0.4);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #6b1dd1, #42023a);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(107, 29, 209, 0.6);
+}
+
+body{
+    background: linear-gradient(135deg, #2c053b, #7021d6);
+    font-family: Arial, sans-serif;
+}     
+
+
+
+/* responsive */
+
+/* @media (max-width:760px){
+    mainh1{
+        font-size: 40px;
+    }
+}
+form{
+    padding: 25px;
+    border-right: 5px solid #c97516;
+    border-bottom: 5px solid #c97516;
+}
+/* naV UL{
+    flex-direction: column;
+    align-items: center;
+} */
+/* NAV A{
+    margin: 5PX 0;
+} */ 
+
+
+
+
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+    main {
+        max-width: 700px;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    form {
+        padding: 25px;
+    }
+
+    .form-section {
+        padding: 20px;
+    }
+
+    button[type="submit"] {
+        padding: 12px 30px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    main > p {
+        font-size: 18px;
+        padding: 0 15px;
+    }
+
+    form {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    input[type="text"], select, textarea {
+        font-size: 15px;
+    }
+
+    .ul1 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    a {
+        margin: 5px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    main > p {
+        font-size: 16px;
+    }
+
+    form {
+        padding: 15px;
+        border-radius: 15px;
+    }
+
+    input[type="text"], select, textarea {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    button[type="submit"] {
+        font-size: 16px;
+        padding: 10px 25px;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 20px 10px;
+    }
+}
+

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Submit Feedback</title>
+    <link rel="stylesheet" href="minifeedback.css">
+</head>
+<body>
+     <div class="div1">
+        <h1>📝 Feedback</h1>
+        <p>We value your opinions and feedback!</p>
+    </div>
+        
+    <hr>
+        <form>
+          <h2>📋 Feedback Form</h2>
+
+           <div class="form-section">
+                <div class="section-title">👤 Personal Information</div>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
+
+    
+        <label for="feedbacktype">feedback type:</label>
+        <select id="feedbacktype" name="feedbacktype">
+            <option value="">Select a type</option>
+            <option value="suggestion">Suggestion</option>
+                <option value="complaint">Complaint</option>
+                <option value="compliment">Compliment</option>
+                <option value="bug">Bug Report</option>
+                <option value="other">Other</option>
+
+        </select>
+        </div>
+        
+
+    <div class="form-section">
+        <div class="section-title">⭐ Rate Your Experience</div>
+          <input type="radio" id="excellent" name="rating"   value="excellent">
+            <label for="excellent">Excellent</label><br>
+            <input type="radio" id="good" name="rating" value="good">
+            <label for="good">Good</label><br>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label><br>
+            <input type="radio" id="poor" name="rating" value="poor">
+            <label for="poor">Poor</label><br>
+            <input type="radio" id="verypoor" name="rating" value="verypoor">
+            <label for="verypoor">Very Poor</label><br>
+
+    </div>
+
+
+    <div class="form-section">
+        <div class="section-title">📱 Portal Usage</div>
+
+            <label>Which sections of the portal do you use most? (Check all that apply)</label><br>
+            <input type="checkbox" id="profile" name="sections" value="profile">
+            <label for="profile">Profile</label><br>
+            <input type="checkbox" id="courses" name="sections" value="courses">
+            <label for="courses">Courses</label><br>
+            <input type="checkbox" id="grades" name="sections" value="grades">
+            <label for="grades">Grades</label><br>
+            <input type="checkbox" id="contact" name="sections" value="contact">
+            <label for="contact">Contact</label><br>
+
+     </div>
+     <div class="form-section">
+      <div class="section-title">💡 Recommendation</div>
+     <label>Would you recommend this portal to other students?</label><br>
+            <input type="radio" id="recyes" name="recommend" value="yes">
+            <label for="recyes">Yes</label>
+            <input type="radio" id="recno" name="recommend" value="no">
+            <label for="recno">No</label>
+            <input type="radio" id="recmaybe" name="recommend" value="maybe">
+            <label for="recmaybe">Maybe</label>
+     </div>
+
+     <div class="form-section">
+        <div class="section-title">✍️ Your Thoughts</div>
+
+           <label for="suggestions">Suggestions for Improvement:</label><br>
+            <textarea id="suggestions" name="suggestions" rows="5" cols="50" placeholder="Any suggestions to make the portal better?"></textarea>
+
+      </div>
+
+           <button type="submit">Submit Feedback</button>
+    </form>
+    <hr>
+
+</body>
+</html>

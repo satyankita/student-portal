@@ -1,0 +1,44 @@
+
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.container{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 80px 120px 100px 100px;
+  gap:20px;
+  background:black;
+  padding: 20px;
+}
+
+.nav{
+  grid-column:1 / span 3;
+  background:orange;
+}
+
+
+.div2{
+  grid-row:2 / span 2;
+  background:rgb(0, 128, 100);
+  height: 340px;
+}
+
+.top-right{
+  grid-column:2 / span 2;
+  background:#079c40;
+  display: inline-block;
+}
+
+.bottom-right1{
+  background:rgb(128, 53, 53);
+  height: 200px;
+}
+
+.bottom-right2{
+  background:rgb(161, 130, 72);
+  height: 200px;
+}

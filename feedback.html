@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal - Submit Feedback</title>
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+     <div class="div1">
+        <h1>Student Profile & Course Portal</h1>
+        <nav>
+            <ul class="ul1">
+            <li><a class="a2" href="index.html">Home</a></li>
+            <li><a class="a2" href="profile.html">Profile</a></li>
+            <li><a class="a2" href="courses.html">courses</a></li>
+            <li><a class="a2" href="feedback.html">Feedback</a></li>
+            <li><a class="a2" href="grades.html">Grades</a></li>
+            <li><a class="a2" href="contact.html">Contact Us</a></li>
+        </ul>
+        </nav>
+    </div>
+    </header>
+    <hr>
+    <main>
+        <h1>📝 Submit feedback</h1>
+        <p>We value your opinions and feedback! Please take a moment to share your thoughts about the Student Portal.</p>
+    <hr>
+        <form>
+          <h2>📋 Feedback Form</h2>
+
+           <div class="form-section">
+                <div class="section-title">👤 Personal Information</div>
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
+
+    
+        <label for="feedbacktype">feedback type:</label>
+        <select id="feedbacktype" name="feedbacktype">
+            <option value="">Select a type</option>
+            <option value="suggestion">Suggestion</option>
+                <option value="complaint">Complaint</option>
+                <option value="compliment">Compliment</option>
+                <option value="bug">Bug Report</option>
+                <option value="other">Other</option>
+
+        </select>
+        </div>
+        
+
+    <div class="form-section">
+        <div class="section-title">⭐ Rate Your Experience</div>
+          <input type="radio" id="excellent" name="rating"   value="excellent">
+            <label for="excellent">Excellent</label><br>
+            <input type="radio" id="good" name="rating" value="good">
+            <label for="good">Good</label><br>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label><br>
+            <input type="radio" id="poor" name="rating" value="poor">
+            <label for="poor">Poor</label><br>
+            <input type="radio" id="verypoor" name="rating" value="verypoor">
+            <label for="verypoor">Very Poor</label><br>
+
+    </div>
+
+
+    <div class="form-section">
+        <div class="section-title">📱 Portal Usage</div>
+
+            <label>Which sections of the portal do you use most? (Check all that apply)</label><br>
+            <input type="checkbox" id="profile" name="sections" value="profile">
+            <label for="profile">Profile</label><br>
+            <input type="checkbox" id="courses" name="sections" value="courses">
+            <label for="courses">Courses</label><br>
+            <input type="checkbox" id="grades" name="sections" value="grades">
+            <label for="grades">Grades</label><br>
+            <input type="checkbox" id="contact" name="sections" value="contact">
+            <label for="contact">Contact</label><br>
+
+     </div>
+     <div class="form-section">
+      <div class="section-title">💡 Recommendation</div>
+     <label>Would you recommend this portal to other students?</label><br>
+            <input type="radio" id="recyes" name="recommend" value="yes">
+            <label for="recyes">Yes</label>
+            <input type="radio" id="recno" name="recommend" value="no">
+            <label for="recno">No</label>
+            <input type="radio" id="recmaybe" name="recommend" value="maybe">
+            <label for="recmaybe">Maybe</label>
+     </div>
+
+     <div class="form-section">
+        <div class="section-title">✍️ Your Thoughts</div>
+
+           <label for="suggestions">Suggestions for Improvement:</label><br>
+            <textarea id="suggestions" name="suggestions" rows="5" cols="50" placeholder="Any suggestions to make the portal better?"></textarea>
+
+      </div>
+
+           <button type="submit">Submit Feedback</button>
+    </form>
+    <hr>
+    </main>
+<footer>
+     <div class="div5">
+        <h4>Stay Connected!</h4>
+                <p>Follow me on social media for updates and new projects</p>
+    <div class="div3">
+        <a href="#" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" title="Twitter"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" title="linkedin"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+    <div class="div4">
+         <h4>Resources</h4>
+                    <ul class="ul2">
+                        <li class="li1">Blog</li>
+                        <li class="li1">Portfolio</li>
+                        <li class="li1">Resume</li>
+                        <li class="li1">FAQ</li>
+                    </ul>
+    </div>
+     <p>&copy; 2024 Portal | Made with passion 💜</p>
+      <p>
+                <a class="a1"  href="#">Privacy Policy</a> | 
+                <a class="a1" href="#">Terms of Service</a> | 
+                <a class="a1" href="#">Contact</a>
+            </p>
+</footer>
+
+</body>
+</html>
